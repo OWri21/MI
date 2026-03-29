@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Counselling Practice Lab</title>
+</head>
+
+<body>
+
+<h1>Counselling Practice Lab</h1>
+
+<p>Talk to the avatar and practise your response.</p>
+
+<h2>Scenario 1 — Practice Client</h2>
+
+<iframe 
+  src="https://embed.liveavatar.com/v1/d200ef12-d53c-4aee-8d23-ce7753c5951d"
+  allow="microphone"
+  title="Practice Client Avatar"
+  style="aspect-ratio: 16/9; width: 100%;">
+</iframe>
+
+<hr>
